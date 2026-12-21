@@ -2,47 +2,232 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Website</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #f3e8ff;
-            color: #333;
-            text-align: center;
-            padding: 40px 20px;
-        }
-
-        .card {
-            background: white;
-            padding: 30px;
-            border-radius: 15px;
-            max-width: 500px;
-            margin: auto;
-        }
-
-        h1 {
-            color: #7928ca;
-        }
-
-        button {
-            background: #7928ca;
-            color: white;
-            padding: 12px 25px;
-            border: none;
-            border-radius: 8px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RMK Technologies | Building the Future</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #080b18;
+  color: white;
+  line-height: 1.6;
+}
+header {
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #252b40;
+}
+.logo {
+  color: #b98aff;
+  font-size: 25px;
+  font-weight: bold;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+.hero {
+  padding: 100px 8%;
+  text-align: center;
+  background: linear-gradient(140deg,#17113b,#080b18);
+}
+.hero h1 {
+  font-size: 44px;
+  line-height: 1.2;
+  margin-bottom: 22px;
+}
+.hero h1 span {
+  color: #b98aff;
+}
+.hero p {
+  max-width: 700px;
+  margin: auto;
+  color: #c5c8d6;
+  font-size: 18px;
+}
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 14px 27px;
+  background: #9148e8;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+section {
+  padding: 65px 8%;
+}
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 35px;
+}
+.section-title span {
+  color: #b98aff;
+}
+.intro {
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+  color: #c5c8d6;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+.card {
+  background: #141a2d;
+  border: 1px solid #292f48;
+  border-radius: 13px;
+  padding: 25px;
+}
+.card h3 {
+  color: #c59aff;
+  margin-bottom: 12px;
+}
+.card p {
+  color: #c5c8d6;
+  font-size: 15px;
+}
+.impact {
+  background: #11172a;
+  text-align: center;
+}
+footer {
+  padding: 30px 8%;
+  text-align: center;
+  color: #a7abc0;
+  border-top: 1px solid #292f48;
+}
+@media(max-width:600px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  nav a {
+    margin: 0 6px;
+    font-size: 12px;
+  }
+  .hero h1 {
+    font-size: 34px;
+  }
+}
+</style>
 </head>
 <body>
 
+<header>
+  <div class="logo">RMK TECHNOLOGIES</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#industries">Industries</a>
+    <a href="#impact">Our Impact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Building Technology.<br>
+  <span>Transforming the Future.</span></h1>
+  <p>
+    We envision an international technology company
+    creating innovative digital solutions that improve
+    businesses, communities and everyday life.
+  </p>
+  <a href="#industries" class="btn">Explore Our Vision</a>
+</div>
+
+<section id="about">
+  <h2 class="section-title">Who <span>We Are</span></h2>
+  <p class="intro">
+    RMK Technologies is an emerging technology venture
+    with a global vision. Our ambition is to develop
+    technology that solves real-world problems, creates
+    opportunities and connects people across industries.
+  </p>
+</section>
+
+<section id="industries">
+  <h2 class="section-title">Our Areas of <span>Innovation</span></h2>
+  <div class="grid">
     <div class="card">
-        <h1>Welcome to My Website!</h1>
-        <p>Hello! I'm learning how to create websites.</p>
-        <p>This is my very first website built with HTML and CSS.</p>
-        <button>Explore More</button>
+      <h3>Healthcare Technology</h3>
+      <p>Digital health platforms, health information systems,
+      health education and smarter healthcare services.</p>
     </div>
+    <div class="card">
+      <h3>Education Technology</h3>
+      <p>Digital learning platforms, student support systems
+      and accessible educational opportunities.</p>
+    </div>
+    <div class="card">
+      <h3>Financial Technology</h3>
+      <p>Innovative financial tools, digital payments
+      and solutions that support businesses.</p>
+    </div>
+    <div class="card">
+      <h3>Business Technology</h3>
+      <p>Software, automation and digital platforms
+      that help organisations grow.</p>
+    </div>
+    <div class="card">
+      <h3>Agriculture Technology</h3>
+      <p>Smart agricultural systems and digital tools
+      supporting farmers and food production.</p>
+    </div>
+    <div class="card">
+      <h3>Artificial Intelligence</h3>
+      <p>Responsible AI applications, intelligent systems
+      and tools that make work more efficient.</p>
+    </div>
+    <div class="card">
+      <h3>Transport & Logistics</h3>
+      <p>Digital solutions for transportation,
+      delivery and supply chain management.</p>
+    </div>
+    <div class="card">
+      <h3>Research & Innovation</h3>
+      <p>Technology research, product development
+      and creative solutions to global challenges.</p>
+    </div>
+  </div>
+</section>
+
+<section class="impact" id="impact">
+  <h2 class="section-title">Our <span>Impact</span></h2>
+  <p class="intro">
+    We want to contribute to Zambia's development by
+    supporting innovation, education and healthcare.
+    One of our long-term ambitions is to collaborate
+    with the University of Lusaka and contribute to
+    digital transformation within the health sector.
+  </p>
+</section>
+
+<section>
+  <h2 class="section-title">Our <span>Vision</span></h2>
+  <p class="intro">
+    To grow from an emerging technology venture into
+    an international company whose innovations create
+    meaningful opportunities and lasting impact.
+  </p>
+</section>
+
+<footer>
+  <p>RMK Technologies</p>
+  <p>Innovation without borders. Impact without limits.</p>
+  <p>© 2026 RMK Technologies. All rights reserved.</p>
+</footer>
 
 </body>
 </html>
